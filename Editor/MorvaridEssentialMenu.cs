@@ -15,7 +15,7 @@ namespace MorvaridEssential
         public static void OpenOrCreateSettings()
         {
             var settings =
-                AssetDatabase.LoadAssetAtPath<MorvaridSoundSetting>(AssetPath);
+                AssetDatabase.LoadAssetAtPath<MorvaridEssential.MorvaridSoundSetting>(AssetPath);
 
             if (settings == null)
             {
